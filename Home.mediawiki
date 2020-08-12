@@ -1,16 +1,1 @@
-* Setup Availability App in your environment in a few quick steps
-
-Login to Azure Active Directory (Portal.Azure.Com) 
-then navigate to Azure AD > Application Registration > New Registration
-[[https://github.com/FSi-Strategies/Availability-App/blob/master/images/App%20Registrations.png?raw=true]]
-
-
-
- then input the name of your application (i.e. MeetingRoom, AvailApp)
-[[https://github.com/FSi-Strategies/Availability-App/blob/master/images/Setttings1.png?raw=true]]
-
-
-Select *Accounts in this organizational directory only*
-<<image>>
-then select *Register*
-<<image>>
+Wiki
