@@ -2,13 +2,12 @@
 
 Login to Azure Active Directory (Portal.Azure.Com) 
 then navigate to Azure AD > Application Registration > New Registration
-
-<<Image Here>>
+[[https://github.com/FSi-Strategies/Availability-App/blob/master/images/App%20Registrations.png?raw=true]]
 
 
 
  then input the name of your application (i.e. MeetingRoom, AvailApp)
-<<Image Here>> 
+[[https://github.com/FSi-Strategies/Availability-App/blob/master/images/Setttings1.png?raw=true]]
 
 
 Select *Accounts in this organizational directory only*
