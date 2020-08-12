@@ -1,0 +1,17 @@
+* Setup Availability App in your environment in a few quick steps
+
+Login to Azure Active Directory (Portal.Azure.Com) 
+then navigate to Azure AD > Application Registration > New Registration
+
+<<Image Here>>
+
+
+
+ then input the name of your application (i.e. MeetingRoom, AvailApp)
+<<Image Here>> 
+
+
+Select *Accounts in this organizational directory only*
+<<image>>
+then select *Register*
+<<image>>
